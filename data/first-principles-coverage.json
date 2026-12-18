@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-18T18:37:02.174Z",
+  "checkedAt": "2026-12-18T22:37:34.154Z",
   "sourceFile": "data/first-principles.json",
-  "dataFetchedAt": "2026-12-18T18:37:02.128Z",
+  "dataFetchedAt": "2026-12-18T22:37:34.115Z",
   "ageMinutes": 0,
   "thresholds": {
     "maxAgeMinutes": 360,
@@ -9,44 +9,49 @@
   },
   "coverage": {
     "requiredFactors": 8,
-    "availableFactors": 7,
+    "availableFactors": 3,
     "missingFactors": [
-      "Gold Spot XAUUSD"
+      "Gold Spot XAUUSD",
+      "US Real Yield 10Y",
+      "US Breakeven Inflation 10Y",
+      "US Effective Fed Funds Rate",
+      "US Treasury Yield 10Y"
     ],
     "staleFactors": [],
     "minNewsRequired": 3,
     "policyCount": 20,
-    "geopoliticalCount": 0,
-    "countryActionCount": 0,
-    "dollarYieldCount": 0,
+    "geopoliticalCount": 9,
+    "countryActionCount": 10,
+    "dollarYieldCount": 6,
     "sourceFailures": [
       {
         "id": "gold_spot_xauusd",
-        "error": "Malformed Stooq daily CSV payload"
+        "error": "The operation timed out."
       },
       {
-        "id": "gdelt_geopolitics",
-        "error": "HTTP 429"
+        "id": "us_real_yield_10y",
+        "error": "HTTP 403"
       },
       {
-        "id": "gdelt_country_actions",
-        "error": "HTTP 429"
+        "id": "us_breakeven_10y",
+        "error": "HTTP 403"
       },
       {
-        "id": "gdelt_dollar_yields",
-        "error": "HTTP 429"
+        "id": "us_fed_funds_effective",
+        "error": "HTTP 403"
+      },
+      {
+        "id": "us_treasury_10y",
+        "error": "HTTP 403"
       }
     ],
     "healthy": false
   },
   "hardFailures": [
-    "Missing required factors: Gold Spot XAUUSD",
-    "Not enough geopolitical events (0/3)",
-    "Not enough country action events (0/3)",
-    "Not enough dollar/yield events (0/3)"
+    "Missing required factors: Gold Spot XAUUSD, US Real Yield 10Y, US Breakeven Inflation 10Y, US Effective Fed Funds Rate, US Treasury Yield 10Y"
   ],
   "warnings": [
-    "Source failures: gold_spot_xauusd (Malformed Stooq daily CSV payload); gdelt_geopolitics (HTTP 429); gdelt_country_actions (HTTP 429); gdelt_dollar_yields (HTTP 429)"
+    "Source failures: gold_spot_xauusd (The operation timed out.); us_real_yield_10y (HTTP 403); us_breakeven_10y (HTTP 403); us_fed_funds_effective (HTTP 403); us_treasury_10y (HTTP 403)"
   ],
   "canProceedToIntegration": false
 }
