@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-19T13:49:19.349Z",
+  "checkedAt": "2026-12-19T18:03:24.062Z",
   "sourceFile": "data/first-principles.json",
-  "dataFetchedAt": "2026-12-19T13:49:19.275Z",
+  "dataFetchedAt": "2026-12-19T18:03:24.033Z",
   "ageMinutes": 0,
   "thresholds": {
     "maxAgeMinutes": 360,
@@ -12,21 +12,25 @@
     "availableFactors": 3,
     "missingFactors": [
       "Gold Spot XAUUSD",
+      "US Dollar Trade Weighted Index",
       "US Real Yield 10Y",
       "US Breakeven Inflation 10Y",
-      "US Effective Fed Funds Rate",
       "VIX Volatility Index"
     ],
     "staleFactors": [],
     "minNewsRequired": 3,
     "policyCount": 20,
     "geopoliticalCount": 6,
-    "countryActionCount": 8,
-    "dollarYieldCount": 8,
+    "countryActionCount": 0,
+    "dollarYieldCount": 0,
     "sourceFailures": [
       {
         "id": "gold_spot_xauusd",
         "error": "Malformed Stooq daily CSV payload"
+      },
+      {
+        "id": "usd_index_trade_weighted",
+        "error": "HTTP 403"
       },
       {
         "id": "us_real_yield_10y",
@@ -37,21 +41,27 @@
         "error": "HTTP 403"
       },
       {
-        "id": "us_fed_funds_effective",
+        "id": "vix",
         "error": "HTTP 403"
       },
       {
-        "id": "vix",
-        "error": "HTTP 403"
+        "id": "gdelt_country_actions",
+        "error": "The operation timed out."
+      },
+      {
+        "id": "gdelt_dollar_yields",
+        "error": "The operation timed out."
       }
     ],
     "healthy": false
   },
   "hardFailures": [
-    "Missing required factors: Gold Spot XAUUSD, US Real Yield 10Y, US Breakeven Inflation 10Y, US Effective Fed Funds Rate, VIX Volatility Index"
+    "Missing required factors: Gold Spot XAUUSD, US Dollar Trade Weighted Index, US Real Yield 10Y, US Breakeven Inflation 10Y, VIX Volatility Index",
+    "Not enough country action events (0/3)",
+    "Not enough dollar/yield events (0/3)"
   ],
   "warnings": [
-    "Source failures: gold_spot_xauusd (Malformed Stooq daily CSV payload); us_real_yield_10y (HTTP 403); us_breakeven_10y (HTTP 403); us_fed_funds_effective (HTTP 403); vix (HTTP 403)"
+    "Source failures: gold_spot_xauusd (Malformed Stooq daily CSV payload); usd_index_trade_weighted (HTTP 403); us_real_yield_10y (HTTP 403); us_breakeven_10y (HTTP 403); vix (HTTP 403); gdelt_country_actions (The operation timed out.); gdelt_dollar_yields (The operation timed out.)"
   ],
   "canProceedToIntegration": false
 }
