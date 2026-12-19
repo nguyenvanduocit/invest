@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-19T01:52:51.500Z",
+  "checkedAt": "2026-12-19T07:25:03.733Z",
   "sourceFile": "data/first-principles.json",
-  "dataFetchedAt": "2026-12-19T01:52:51.466Z",
+  "dataFetchedAt": "2026-12-19T07:25:03.689Z",
   "ageMinutes": 0,
   "thresholds": {
     "maxAgeMinutes": 360,
@@ -12,56 +12,41 @@
     "availableFactors": 4,
     "missingFactors": [
       "Gold Spot XAUUSD",
-      "US Dollar Trade Weighted Index",
-      "US Breakeven Inflation 10Y",
-      "US Treasury Yield 10Y"
+      "US Real Yield 10Y",
+      "US Effective Fed Funds Rate",
+      "VIX Volatility Index"
     ],
     "staleFactors": [],
     "minNewsRequired": 3,
     "policyCount": 20,
-    "geopoliticalCount": 0,
-    "countryActionCount": 0,
-    "dollarYieldCount": 0,
+    "geopoliticalCount": 9,
+    "countryActionCount": 8,
+    "dollarYieldCount": 8,
     "sourceFailures": [
       {
         "id": "gold_spot_xauusd",
-        "error": "The operation timed out."
+        "error": "Malformed Stooq daily CSV payload"
       },
       {
-        "id": "usd_index_trade_weighted",
+        "id": "us_real_yield_10y",
         "error": "HTTP 403"
       },
       {
-        "id": "us_breakeven_10y",
+        "id": "us_fed_funds_effective",
         "error": "HTTP 403"
       },
       {
-        "id": "us_treasury_10y",
+        "id": "vix",
         "error": "HTTP 403"
-      },
-      {
-        "id": "gdelt_geopolitics",
-        "error": "HTTP 429"
-      },
-      {
-        "id": "gdelt_country_actions",
-        "error": "HTTP 429"
-      },
-      {
-        "id": "gdelt_dollar_yields",
-        "error": "HTTP 429"
       }
     ],
     "healthy": false
   },
   "hardFailures": [
-    "Missing required factors: Gold Spot XAUUSD, US Dollar Trade Weighted Index, US Breakeven Inflation 10Y, US Treasury Yield 10Y",
-    "Not enough geopolitical events (0/3)",
-    "Not enough country action events (0/3)",
-    "Not enough dollar/yield events (0/3)"
+    "Missing required factors: Gold Spot XAUUSD, US Real Yield 10Y, US Effective Fed Funds Rate, VIX Volatility Index"
   ],
   "warnings": [
-    "Source failures: gold_spot_xauusd (The operation timed out.); usd_index_trade_weighted (HTTP 403); us_breakeven_10y (HTTP 403); us_treasury_10y (HTTP 403); gdelt_geopolitics (HTTP 429); gdelt_country_actions (HTTP 429); gdelt_dollar_yields (HTTP 429)"
+    "Source failures: gold_spot_xauusd (Malformed Stooq daily CSV payload); us_real_yield_10y (HTTP 403); us_fed_funds_effective (HTTP 403); vix (HTTP 403)"
   ],
   "canProceedToIntegration": false
 }
