@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-19T07:25:03.733Z",
+  "checkedAt": "2026-12-19T13:49:19.349Z",
   "sourceFile": "data/first-principles.json",
-  "dataFetchedAt": "2026-12-19T07:25:03.689Z",
+  "dataFetchedAt": "2026-12-19T13:49:19.275Z",
   "ageMinutes": 0,
   "thresholds": {
     "maxAgeMinutes": 360,
@@ -9,17 +9,18 @@
   },
   "coverage": {
     "requiredFactors": 8,
-    "availableFactors": 4,
+    "availableFactors": 3,
     "missingFactors": [
       "Gold Spot XAUUSD",
       "US Real Yield 10Y",
+      "US Breakeven Inflation 10Y",
       "US Effective Fed Funds Rate",
       "VIX Volatility Index"
     ],
     "staleFactors": [],
     "minNewsRequired": 3,
     "policyCount": 20,
-    "geopoliticalCount": 9,
+    "geopoliticalCount": 6,
     "countryActionCount": 8,
     "dollarYieldCount": 8,
     "sourceFailures": [
@@ -29,6 +30,10 @@
       },
       {
         "id": "us_real_yield_10y",
+        "error": "HTTP 403"
+      },
+      {
+        "id": "us_breakeven_10y",
         "error": "HTTP 403"
       },
       {
@@ -43,10 +48,10 @@
     "healthy": false
   },
   "hardFailures": [
-    "Missing required factors: Gold Spot XAUUSD, US Real Yield 10Y, US Effective Fed Funds Rate, VIX Volatility Index"
+    "Missing required factors: Gold Spot XAUUSD, US Real Yield 10Y, US Breakeven Inflation 10Y, US Effective Fed Funds Rate, VIX Volatility Index"
   ],
   "warnings": [
-    "Source failures: gold_spot_xauusd (Malformed Stooq daily CSV payload); us_real_yield_10y (HTTP 403); us_fed_funds_effective (HTTP 403); vix (HTTP 403)"
+    "Source failures: gold_spot_xauusd (Malformed Stooq daily CSV payload); us_real_yield_10y (HTTP 403); us_breakeven_10y (HTTP 403); us_fed_funds_effective (HTTP 403); vix (HTTP 403)"
   ],
   "canProceedToIntegration": false
 }
