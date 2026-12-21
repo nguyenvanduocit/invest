@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-21T06:50:19.274Z",
+  "checkedAt": "2026-12-21T16:35:41.356Z",
   "sourceFile": "data/first-principles.json",
-  "dataFetchedAt": "2026-12-21T06:50:19.228Z",
+  "dataFetchedAt": "2026-12-21T16:35:41.323Z",
   "ageMinutes": 0,
   "thresholds": {
     "maxAgeMinutes": 360,
@@ -9,28 +9,25 @@
   },
   "coverage": {
     "requiredFactors": 8,
-    "availableFactors": 3,
+    "availableFactors": 4,
     "missingFactors": [
       "Gold Spot XAUUSD",
-      "US Dollar Trade Weighted Index",
       "US Real Yield 10Y",
       "US Breakeven Inflation 10Y",
-      "US Effective Fed Funds Rate"
+      "US Treasury Yield 2Y"
     ],
-    "staleFactors": [],
+    "staleFactors": [
+      "US Dollar Trade Weighted Index (2026-12-11)"
+    ],
     "minNewsRequired": 3,
     "policyCount": 20,
-    "geopoliticalCount": 0,
-    "countryActionCount": 0,
-    "dollarYieldCount": 0,
+    "geopoliticalCount": 6,
+    "countryActionCount": 9,
+    "dollarYieldCount": 9,
     "sourceFailures": [
       {
         "id": "gold_spot_xauusd",
         "error": "The operation timed out."
-      },
-      {
-        "id": "usd_index_trade_weighted",
-        "error": "HTTP 403"
       },
       {
         "id": "us_real_yield_10y",
@@ -41,32 +38,18 @@
         "error": "HTTP 403"
       },
       {
-        "id": "us_fed_funds_effective",
+        "id": "us_treasury_2y",
         "error": "HTTP 403"
-      },
-      {
-        "id": "gdelt_geopolitics",
-        "error": "HTTP 429"
-      },
-      {
-        "id": "gdelt_country_actions",
-        "error": "HTTP 429"
-      },
-      {
-        "id": "gdelt_dollar_yields",
-        "error": "HTTP 429"
       }
     ],
     "healthy": false
   },
   "hardFailures": [
-    "Missing required factors: Gold Spot XAUUSD, US Dollar Trade Weighted Index, US Real Yield 10Y, US Breakeven Inflation 10Y, US Effective Fed Funds Rate",
-    "Not enough geopolitical events (0/3)",
-    "Not enough country action events (0/3)",
-    "Not enough dollar/yield events (0/3)"
+    "Missing required factors: Gold Spot XAUUSD, US Real Yield 10Y, US Breakeven Inflation 10Y, US Treasury Yield 2Y"
   ],
   "warnings": [
-    "Source failures: gold_spot_xauusd (The operation timed out.); usd_index_trade_weighted (HTTP 403); us_real_yield_10y (HTTP 403); us_breakeven_10y (HTTP 403); us_fed_funds_effective (HTTP 403); gdelt_geopolitics (HTTP 429); gdelt_country_actions (HTTP 429); gdelt_dollar_yields (HTTP 429)"
+    "Stale factors: US Dollar Trade Weighted Index (2026-12-11)",
+    "Source failures: gold_spot_xauusd (The operation timed out.); us_real_yield_10y (HTTP 403); us_breakeven_10y (HTTP 403); us_treasury_2y (HTTP 403)"
   ],
   "canProceedToIntegration": false
 }
