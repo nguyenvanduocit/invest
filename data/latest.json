@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-28T04:38:53.760Z",
+  "timestamp": "2026-12-28T13:52:53.201Z",
   "normalized": [
     {
       "source": "TwelveData",
       "country": "International",
       "originalCurrency": "USD",
-      "originalPricePerGram": 115.86467310752809,
-      "vndPerGram": 3003263.3074032953,
-      "vndPerTael": 112622374.02762358
+      "originalPricePerGram": 115.37537994116417,
+      "vndPerGram": 2990580.6132421494,
+      "vndPerTael": 112146772.9965806
     },
     {
       "source": "SJC Miếng",
@@ -29,25 +29,33 @@
       "source": "GoldPricez-VN",
       "country": "Vietnam",
       "originalCurrency": "VND",
-      "originalPricePerGram": 3000022.38,
-      "vndPerGram": 3000022.38,
-      "vndPerTael": 112500839.25
+      "originalPricePerGram": 2998048.22,
+      "vndPerGram": 2998048.22,
+      "vndPerTael": 112426808.25000001
     },
     {
       "source": "Calculated (XAUUSD × USD/CNY)",
       "country": "China",
       "originalCurrency": "CNY",
-      "originalPricePerGram": 775.134663089363,
-      "vndPerGram": 3003263.3074032953,
-      "vndPerTael": 112622374.02762358
+      "originalPricePerGram": 771.8612918063884,
+      "vndPerGram": 2990580.61324215,
+      "vndPerTael": 112146772.99658062
     },
     {
       "source": "Calculated (XAUUSD × USD/RUB)",
       "country": "Russia",
       "originalCurrency": "RUB",
-      "originalPricePerGram": 9503.220488279454,
-      "vndPerGram": 3003263.3074032953,
-      "vndPerTael": 112622374.02762358
+      "originalPricePerGram": 9463.088662774284,
+      "vndPerGram": 2990580.613242149,
+      "vndPerTael": 112146772.99658059
+    },
+    {
+      "source": "IBJA-gold 999",
+      "country": "India",
+      "originalCurrency": "INR",
+      "originalPricePerGram": 12472.8,
+      "vndPerGram": 3476349.0756129026,
+      "vndPerTael": 130363090.33548385
     }
   ],
   "raw": {
@@ -59,7 +67,7 @@
         "pricePerTael": 134400000,
         "buyPrice": 130400000,
         "sellPrice": 134400000,
-        "timestamp": "2026-12-28T04:38:53.002Z",
+        "timestamp": "2026-12-28T13:52:52.292Z",
         "raw": {
           "name": "SJC",
           "buyText": "130.400",
@@ -74,7 +82,7 @@
         "pricePerTael": 134200000,
         "buyPrice": 130200000,
         "sellPrice": 134200000,
-        "timestamp": "2026-12-28T04:38:53.006Z",
+        "timestamp": "2026-12-28T13:52:52.294Z",
         "raw": {
           "name": "SJC",
           "buyText": "130.200",
@@ -86,11 +94,11 @@
         "source": "GoldPricez-VN",
         "country": "Vietnam",
         "currency": "VND",
-        "pricePerGram": 3000022.38,
-        "pricePerTael": 112500839.25,
-        "timestamp": "2026-12-28T04:38:52.799Z",
+        "pricePerGram": 2998048.22,
+        "pricePerTael": 112426808.25000001,
+        "timestamp": "2026-12-28T13:52:51.930Z",
         "raw": {
-          "matched": "\n    \n     = 3,000,022.38  \n    \n        \n    \n        VND \n    \n    \n     ?\n     \n"
+          "matched": "\n    \n     = 2,998,048.22  \n    \n        \n    \n        VND \n    \n    \n     ?\n     \n"
         }
       }
     ],
@@ -99,15 +107,15 @@
         "source": "TwelveData",
         "country": "International",
         "currency": "USD",
-        "pricePerOunce": 3603.79686,
-        "pricePerGram": 115.86467310752809,
+        "pricePerOunce": 3588.57813,
+        "pricePerGram": 115.37537994116417,
         "timestamp": "2026-12-28T00:00:00.000Z",
         "raw": {
           "datetime": "2026-12-28",
           "open": "3632.83384",
           "high": "3642.90898",
-          "low": "3585.38787",
-          "close": "3603.79686"
+          "low": "3582.43175",
+          "close": "3588.57813"
         }
       }
     ],
@@ -116,11 +124,11 @@
         "source": "Calculated (XAUUSD × USD/CNY)",
         "country": "China",
         "currency": "CNY",
-        "pricePerOunce": 24109.400993400002,
-        "pricePerGram": 775.134663089363,
+        "pricePerOunce": 24007.5876897,
+        "pricePerGram": 771.8612918063884,
         "timestamp": "2026-12-28T00:00:00.000Z",
         "raw": {
-          "xauusdPrice": 3603.79686,
+          "xauusdPrice": 3588.57813,
           "cnyRate": 6.69
         }
       }
@@ -130,16 +138,29 @@
         "source": "Calculated (XAUUSD × USD/RUB)",
         "country": "Russia",
         "currency": "RUB",
-        "pricePerOunce": 295583.4184572,
-        "pricePerGram": 9503.220488279454,
+        "pricePerOunce": 294335.17822259996,
+        "pricePerGram": 9463.088662774284,
         "timestamp": "2026-12-28T00:00:00.000Z",
         "raw": {
-          "xauusdPrice": 3603.79686,
+          "xauusdPrice": 3588.57813,
           "rubRate": 82.02
         }
       }
     ],
-    "india": []
+    "india": [
+      {
+        "source": "IBJA-gold 999",
+        "country": "India",
+        "currency": "INR",
+        "pricePerGram": 12472.8,
+        "timestamp": "2026-12-28T13:52:53.195Z",
+        "raw": {
+          "label": "gold 999",
+          "priceText": "124728",
+          "note": "Original price per 10g"
+        }
+      }
+    ]
   },
   "exchangeRates": {
     "USD": 1,
@@ -149,8 +170,8 @@
     "INR": 93
   },
   "vietnamPremium": {
-    "premiumPercent": 19.336855718416032,
-    "benchmarkVND": 112622374.02762358,
+    "premiumPercent": 19.84294902903529,
+    "benchmarkVND": 112146772.9965806,
     "localPriceVND": 134400000
   }
 }
