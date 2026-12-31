@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T07:39:52.576Z",
+  "fetchedAt": "2026-12-31T15:57:18.925Z",
   "factors": [
     {
       "id": "gold_spot_xauusd",
@@ -1556,17 +1556,13 @@
       "unit": "index",
       "relationToGold": "direct",
       "latest": {
-        "date": "2026-12-29",
-        "value": 15.55
+        "date": "2026-12-30",
+        "value": 16.82
       },
-      "change1dPct": 0.78,
-      "change5dPct": -8.53,
-      "change20dPct": -28.83,
+      "change1dPct": 8.17,
+      "change5dPct": -3.05,
+      "change20dPct": -11.84,
       "recent": [
-        {
-          "date": "2026-10-06",
-          "value": 15.01
-        },
         {
           "date": "2026-10-07",
           "value": 15.08
@@ -1802,6 +1798,10 @@
         {
           "date": "2026-12-29",
           "value": 15.55
+        },
+        {
+          "date": "2026-12-30",
+          "value": 16.82
         }
       ]
     }
@@ -1956,16 +1956,16 @@
       "id": "gold_spot_xauusd",
       "label": "Gold Spot XAUUSD",
       "kind": "factor",
-      "fetchedAt": "2026-12-31T07:39:32.574Z",
+      "fetchedAt": "2026-12-31T15:57:07.512Z",
       "ok": false,
       "count": 0,
-      "error": "The operation timed out."
+      "error": "Malformed Stooq daily CSV payload"
     },
     {
       "id": "usd_index_trade_weighted",
       "label": "US Dollar Trade Weighted Index",
       "kind": "factor",
-      "fetchedAt": "2026-12-31T07:39:32.574Z",
+      "fetchedAt": "2026-12-31T15:57:07.513Z",
       "ok": true,
       "count": 5259
     },
@@ -1973,7 +1973,7 @@
       "id": "us_real_yield_10y",
       "label": "US Real Yield 10Y",
       "kind": "factor",
-      "fetchedAt": "2026-12-31T07:39:32.574Z",
+      "fetchedAt": "2026-12-31T15:57:07.513Z",
       "ok": true,
       "count": 6001
     },
@@ -1981,7 +1981,7 @@
       "id": "us_breakeven_10y",
       "label": "US Breakeven Inflation 10Y",
       "kind": "factor",
-      "fetchedAt": "2026-12-31T07:39:32.574Z",
+      "fetchedAt": "2026-12-31T15:57:07.513Z",
       "ok": true,
       "count": 6002
     },
@@ -1989,7 +1989,7 @@
       "id": "us_fed_funds_effective",
       "label": "US Effective Fed Funds Rate",
       "kind": "factor",
-      "fetchedAt": "2026-12-31T07:39:32.574Z",
+      "fetchedAt": "2026-12-31T15:57:07.513Z",
       "ok": true,
       "count": 26480
     },
@@ -1997,7 +1997,7 @@
       "id": "us_treasury_10y",
       "label": "US Treasury Yield 10Y",
       "kind": "factor",
-      "fetchedAt": "2026-12-31T07:39:32.574Z",
+      "fetchedAt": "2026-12-31T15:57:07.513Z",
       "ok": true,
       "count": 16232
     },
@@ -2005,7 +2005,7 @@
       "id": "us_treasury_2y",
       "label": "US Treasury Yield 2Y",
       "kind": "factor",
-      "fetchedAt": "2026-12-31T07:39:32.574Z",
+      "fetchedAt": "2026-12-31T15:57:07.513Z",
       "ok": true,
       "count": 12640
     },
@@ -2013,15 +2013,15 @@
       "id": "vix",
       "label": "VIX Volatility Index",
       "kind": "factor",
-      "fetchedAt": "2026-12-31T07:39:32.574Z",
+      "fetchedAt": "2026-12-31T15:57:07.513Z",
       "ok": true,
-      "count": 9348
+      "count": 9349
     },
     {
       "id": "fed_speeches",
       "label": "Federal Reserve Speeches",
       "kind": "policy_feed",
-      "fetchedAt": "2026-12-31T07:39:32.575Z",
+      "fetchedAt": "2026-12-31T15:57:07.513Z",
       "ok": true,
       "count": 10
     },
@@ -2029,7 +2029,7 @@
       "id": "fed_monetary",
       "label": "Federal Reserve Monetary Policy Press Releases",
       "kind": "policy_feed",
-      "fetchedAt": "2026-12-31T07:39:32.575Z",
+      "fetchedAt": "2026-12-31T15:57:07.513Z",
       "ok": true,
       "count": 10
     },
@@ -2037,7 +2037,7 @@
       "id": "ecb_press",
       "label": "ECB Press / Speeches",
       "kind": "policy_feed",
-      "fetchedAt": "2026-12-31T07:39:32.575Z",
+      "fetchedAt": "2026-12-31T15:57:07.513Z",
       "ok": true,
       "count": 10
     },
@@ -2045,7 +2045,7 @@
       "id": "boe_news",
       "label": "Bank of England News",
       "kind": "policy_feed",
-      "fetchedAt": "2026-12-31T07:39:32.575Z",
+      "fetchedAt": "2026-12-31T15:57:07.513Z",
       "ok": true,
       "count": 10
     },
@@ -2053,7 +2053,7 @@
       "id": "gdelt_geopolitics",
       "label": "Geopolitical stress around gold safe-haven flows",
       "kind": "event_feed",
-      "fetchedAt": "2026-12-31T07:39:32.575Z",
+      "fetchedAt": "2026-12-31T15:57:07.513Z",
       "ok": false,
       "count": 0,
       "error": "HTTP 429"
@@ -2062,7 +2062,7 @@
       "id": "gdelt_country_actions",
       "label": "Central bank and sovereign policy actions",
       "kind": "event_feed",
-      "fetchedAt": "2026-12-31T07:39:32.575Z",
+      "fetchedAt": "2026-12-31T15:57:07.513Z",
       "ok": false,
       "count": 0,
       "error": "HTTP 429"
@@ -2071,7 +2071,7 @@
       "id": "gdelt_dollar_yields",
       "label": "US dollar and yield narrative around gold",
       "kind": "event_feed",
-      "fetchedAt": "2026-12-31T07:39:32.575Z",
+      "fetchedAt": "2026-12-31T15:57:07.513Z",
       "ok": false,
       "count": 0,
       "error": "HTTP 429"
@@ -2092,7 +2092,7 @@
     "sourceFailures": [
       {
         "id": "gold_spot_xauusd",
-        "error": "The operation timed out."
+        "error": "Malformed Stooq daily CSV payload"
       },
       {
         "id": "gdelt_geopolitics",
